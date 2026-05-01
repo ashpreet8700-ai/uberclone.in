@@ -1,0 +1,187 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+    scroll-margin-top: 6rem;
+    overflow-x: hidden;
+}
+
+section{
+    padding: 2rem 9%;
+}
+
+.heading{
+    text-align: center;
+    font-size: 4rem;
+    color: #333;
+    padding: 1rem;
+    margin: 2rem 0;
+    background: rgba(255,51,153,.05);
+}
+
+.heading span{
+    color: rgb(248, 101, 125);
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    background: #333;
+    color: white;
+    padding: 0.9rem 3.5rem;
+    font-size: 1.7rem;
+}
+
+.btn:hover{
+    background-color:  rgb(248, 101, 125);
+}
+
+.container-fluid{
+    position: fixed;
+    background: rgb(255, 255, 255);
+    padding: 2rem 9%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 1em rgb(205, 204, 204);
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.main {
+    color: #333333;
+    text-decoration: none;
+    font-size: 4rem;
+    font-weight: bold;
+}
+
+.container-fluid span{
+    color: pink;
+
+}
+
+.container-fluid li {
+    display: inline;
+  padding: 0 1.5rem;
+ 
+}
+
+.a1{
+    color: #666;
+    text-decoration: none;
+    font-size: 2rem;
+}
+
+.a1:hover{
+    color: pink;
+}
+
+.icons a {
+    font-size: 2rem;
+    color: #333;
+    margin-left: 1.5rem;
+}
+
+.icons a:hover{
+    color: pink;
+}
+
+.Home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url(image/flowerb\ g.avif);
+    background-size: cover;
+    background-position: center;
+}
+
+.Home .content{
+    max-width: 50rem;
+}
+
+.Home .content h3{
+    font-size: 6rem;
+    color: black;
+}
+
+.Home .content span{
+    font-size: 3.5rem;
+    color: rgb(248, 101, 125);
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.Home .content p{
+    font-size: 1.5rem;
+    color: #555555;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.About .row{
+    display: flex;
+    align-items: center;
+    gap: 2rem; 
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+
+.About .row .video-container{
+    flex: 1 1 40rem;
+    position: relative;
+}
+
+.About .row .video-container video{
+    width: 100%;
+    border: 1.5rem solid #fff;
+    border-radius: 5rem;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    height: 100%;
+    object-fit: cover;
+}
+
+.About .row .video-container h3{
+    position: absolute;
+    top: 80%;
+    transform : translateY(-50%);
+    font-size: 3rem;
+    background:  rgb(255, 255, 255);
+    width: 100%;
+    padding: 1rem 2rem;
+    text-align: center;
+    mix-blend-mode: screen;
+}
+
+.About .row .content{
+    flex: 1 1 40rem;
+}
+
+.About .row .content h3{
+    font-size: 3rem;
+    color: #333;
+}
+
+.About .row .content p{
+    font-size: 1.5rem;
+    color: #999;
+    padding: 5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+
+.About .row .content .p1{
+    font-size: 1.5rem;
+    color: #999;
+    padding: .5rem 0;
+    padding-top: 0;
+    line-height: 1.5;
+}
+
+
+
